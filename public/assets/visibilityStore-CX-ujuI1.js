@@ -1,0 +1,1 @@
+import{v as e}from"./index-DNtEUbcv.js";const i=["sales","stock","cart","profile","checkStock"],o=e({});i.forEach(t=>{const s=localStorage.getItem(t);o[t]=s!==null?JSON.parse(s):!0});function r(t,s){o[t]=s,localStorage.setItem(t,JSON.stringify(s))}export{r as s,o as v};
